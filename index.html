@@ -27,6 +27,37 @@ h1,h2,h3{font-family:Montserrat,Inter,sans-serif}
 .btn{transition:transform .15s ease,background-color .15s ease}.btn:hover{transform:translateY(-1px)}
 .btn-y:hover{background:#FFD866 !important}
 .card:hover{border-color:#2EC4B6 !important}
+.fcard{background:#fff;border:1px solid #D6EEE4;border-radius:24px;padding:32px;box-shadow:0 20px 50px rgba(11,31,42,.08);display:flex;flex-direction:column;gap:24px}
+.fprog-top{display:flex;justify-content:space-between;font-size:14px;font-weight:700;color:#0B6E55;margin-bottom:8px}
+.fbar{height:8px;border-radius:99px;background:#E3F1EC;overflow:hidden}.fbar div{height:100%;border-radius:99px;background:linear-gradient(90deg,#0E8F6E,#2EC4B6);transition:width .4s ease}
+.fstep{display:flex;flex-direction:column;gap:22px;animation:pop .4s cubic-bezier(.2,.8,.2,1) both}.fstep[hidden]{display:none}
+.frow{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.fld{display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:600;color:#0F2430}
+.fld input,.fld textarea{font:inherit;font-weight:400;font-size:16px;padding:12px 14px;min-height:48px;border:1.5px solid #CFE3DC;border-radius:12px;background:#FBFEFD;color:#0F2430;outline:none}
+.fld input:focus,.fld textarea:focus{border-color:#0E8F6E;box-shadow:0 0 0 4px rgba(14,143,110,.12)}
+.fld input.bad{border-color:#C2410C}
+.q{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.q legend{font-size:15px;font-weight:600;color:#0F2430;padding:0;margin-bottom:10px}.qhint{font-weight:400;color:#5E7A82;margin-left:8px;font-size:13px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{position:relative;cursor:pointer}.pill input{position:absolute;opacity:0;pointer-events:none}
+.pill span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #CFE3DC;background:#fff;font-size:14px;font-weight:500;color:#33505A;transition:all .15s ease}
+.pill:hover span{border-color:#2EC4B6}
+.pill input:checked+span{background:#0E8F6E;border-color:#0E8F6E;color:#fff}
+.pill input:focus-visible+span{box-shadow:0 0 0 4px rgba(14,143,110,.25)}
+.fnav{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+.fbtn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:inherit;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;border:0;transition:transform .15s ease}.fbtn:hover{transform:translateY(-1px)}.fbtn[hidden]{display:none}
+.fbtn-main{background:#0B1F2A;color:#fff}.fbtn-ghost{background:transparent;color:#0B1F2A;border:1.5px solid #CFE3DC}.fbtn-wa{background:#FFC83D;color:#0B1F2A}.fbtn-wa:hover{background:#FFD866}
+.ferr{margin:0;color:#B42318;font-size:14px;font-weight:600}.ferr[hidden]{display:none}
+.fpriv{margin:0;font-size:13px;color:#5E7A82;line-height:1.5}
+.res-head{display:flex;align-items:center;gap:18px}
+.res-num{flex:none;width:72px;height:72px;border-radius:20px;background:#0B1F2A;color:#FFC83D;display:flex;align-items:center;justify-content:center;font-family:Montserrat,sans-serif;font-weight:800;font-size:32px}
+.res-kicker{margin:0 0 4px;font-size:12px;font-weight:700;letter-spacing:.16em;color:#0E8F6E}
+.res-list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.res-list li{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:#F6FBF9;border:1px solid #DCEBE6;font-size:15px;line-height:1.45;animation:pop .4s cubic-bezier(.2,.8,.2,1) both}
+.res-list li b{display:block;color:#0F2430}.res-list li small{color:#0B6E55;font-weight:600;font-size:13px}
+.res-dot{flex:none;width:10px;height:10px;border-radius:3px;transform:rotate(45deg);background:#FFC83D;margin-top:6px}
+.res-services{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.res-chip{padding:6px 12px;border-radius:999px;background:#E3F7F5;color:#0B6E55;font-size:13px;font-weight:700}
+@media (max-width:640px){.fcard{padding:22px}.fnav .fbtn{flex:1 1 100%}}
 .ifw{display:contents}.ifw[hidden]{display:none}
 html{scroll-behavior:smooth}
 @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
@@ -64,6 +95,7 @@ html{scroll-behavior:smooth}
         <a href="#solucoes" style="color: #C9DCE0; text-decoration: none;">Soluções</a>
         <a href="#como-funciona" style="color: #C9DCE0; text-decoration: none;">Como funciona</a>
         <a href="#regras" style="color: #C9DCE0; text-decoration: none;">IA dentro das regras</a>
+        <a href="#diagnostico" style="color: #C9DCE0; text-decoration: none;">Diagnóstico</a>
         <a class="btn btn-y" href="https://wa.me/5579996873088?text=Ol%C3%A1%2C%20SAAD%21%20Tenho%20uma%20cl%C3%ADnica%20e%20quero%20um%20diagn%C3%B3stico%20do%20atendimento." target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #FFC83D; color: #0B1F2A; text-decoration: none; font-weight: 700;">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"></path></svg>
           Falar no WhatsApp
@@ -85,7 +117,7 @@ html{scroll-behavior:smooth}
         <p class="in" style="animation-delay: .25s; margin: 0; min-height: 34px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.3; color: #FFFFFF;">Uma IA que <span style="color: #FFC83D;"><span id="rot">agenda consultas</span></span><span class="caret" style="color: #FFC83D;"></span></p>
         <p class="in" style="animation-delay: .4s; margin: 0; font-size: 19px; line-height: 1.6; color: #B9CED3; max-width: 580px;">A SAAD Inteligência Comercial implanta atendimento com IA no WhatsApp, organiza o time comercial e treina a sua equipe para transformar mensagens em consultas agendadas.</p>
         <div class="in" style="animation-delay: .55s; display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px;">
-          <a class="btn btn-y" href="https://wa.me/5579996873088?text=Ol%C3%A1%2C%20SAAD%21%20Tenho%20uma%20cl%C3%ADnica%20e%20quero%20um%20diagn%C3%B3stico%20do%20atendimento." target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #FFC83D; color: #0B1F2A; text-decoration: none; font-weight: 700; font-size: 17px;">Quero um diagnóstico da minha clínica</a>
+          <a class="btn btn-y" href="#diagnostico" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #FFC83D; color: #0B1F2A; text-decoration: none; font-weight: 700; font-size: 17px;">Quero um diagnóstico da minha clínica</a>
           <a class="btn" href="#como-funciona" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 24px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.28); color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 17px;">Ver como funciona</a>
         </div>
         <ul style="margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 14px; color: #9FB9BF;">
@@ -216,7 +248,7 @@ html{scroll-behavior:smooth}
         <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.16em; color: #FFC83D;">COMECE POR AQUI</span>
         <h2 style="margin: 0; font-size: 40px; line-height: 1.15; font-weight: 800; color: #FFFFFF;">Diagnóstico de atendimento</h2>
         <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #B9CED3;">Antes de propor qualquer coisa, medimos como a sua clínica atende hoje. Você recebe um relatório com os números e um plano do que melhorar.</p>
-        <a class="btn btn-y" href="https://wa.me/5579996873088?text=Ol%C3%A1%2C%20SAAD%21%20Tenho%20uma%20cl%C3%ADnica%20e%20quero%20um%20diagn%C3%B3stico%20do%20atendimento." target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #FFC83D; color: #0B1F2A; text-decoration: none; font-weight: 700; font-size: 17px;">Agendar meu diagnóstico</a>
+        <a class="btn btn-y" href="#diagnostico" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #FFC83D; color: #0B1F2A; text-decoration: none; font-weight: 700; font-size: 17px;">Agendar meu diagnóstico</a>
       </div>
       <ul style="flex: 1 1 420px; min-width: 0; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;">
         <li class="rv" style="padding: 22px; border-radius: 18px; background: rgba(255,255,255,0.06); border: 1px solid rgba(46,196,182,0.3); display: flex; flex-direction: column; gap: 6px;"><strong style="color: #FFFFFF; font-size: 16px;">Cliente oculto</strong><span style="color: #A9C3C9; font-size: 14px; line-height: 1.5;">Falamos com a clínica como um paciente.</span></li>
@@ -224,6 +256,64 @@ html{scroll-behavior:smooth}
         <li class="rv" style="padding: 22px; border-radius: 18px; background: rgba(255,255,255,0.06); border: 1px solid rgba(46,196,182,0.3); display: flex; flex-direction: column; gap: 6px;"><strong style="color: #FFFFFF; font-size: 16px;">Taxa de agendamento</strong><span style="color: #A9C3C9; font-size: 14px; line-height: 1.5;">Quantas conversas viram consulta.</span></li>
         <li class="rv2" style="padding: 22px; border-radius: 18px; background: rgba(255,255,255,0.06); border: 1px solid rgba(46,196,182,0.3); display: flex; flex-direction: column; gap: 6px;"><strong style="color: #FFFFFF; font-size: 16px;">Plano de ação</strong><span style="color: #A9C3C9; font-size: 14px; line-height: 1.5;">O que fazer primeiro e o retorno esperado.</span></li>
       </ul>
+    </div>
+  </section>
+
+
+  <!-- Formulário de diagnóstico -->
+  <section id="diagnostico" style="background: #F2FBF7; scroll-margin-top: 16px;">
+    <div style="max-width: 880px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 28px;">
+      <div class="rv" style="display: flex; flex-direction: column; gap: 12px;">
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.16em; color: #0E8F6E;">QUERO UM DIAGNÓSTICO</span>
+        <h2 style="margin: 0; font-size: 40px; line-height: 1.15; font-weight: 800; letter-spacing: -0.01em;">Conte como está a sua clínica e veja os pontos de atenção na hora</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #33505A;">São 3 etapas rápidas. No fim, você recebe um pré-diagnóstico e envia as respostas para a SAAD pelo WhatsApp.</p>
+      </div>
+      <form id="diagForm" class="fcard" novalidate>
+        <div class="fprog"><div class="fprog-top"><span id="fStepLabel">Etapa 1 de 3 · Sua clínica</span><span id="fStepPct">33%</span></div><div class="fbar"><div id="fBar" style="width:33%"></div></div></div>
+        <div class="fstep" data-step="1">
+  <div class="frow">
+    <label class="fld"><span>Nome da clínica *</span><input type="text" name="clinica" autocomplete="organization" required></label>
+    <label class="fld"><span>Seu nome *</span><input type="text" name="nome" autocomplete="name" required></label>
+  </div>
+  <div class="frow">
+    <label class="fld"><span>Especialidade</span><input type="text" name="especialidade" placeholder="Ex.: dermatologia, odontologia"></label>
+    <label class="fld"><span>Cidade</span><input type="text" name="cidade" placeholder="Aracaju"></label>
+  </div>
+  <fieldset class="q"><legend>Sua função na clínica</legend><div class="pills"><label class="pill"><input type="radio" name="funcao" value="Dono(a) ou sócio(a)"><span>Dono(a) ou sócio(a)</span></label><label class="pill"><input type="radio" name="funcao" value="Gestor(a)"><span>Gestor(a)</span></label><label class="pill"><input type="radio" name="funcao" value="Recepção"><span>Recepção</span></label><label class="pill"><input type="radio" name="funcao" value="Outra"><span>Outra</span></label></div></fieldset>
+  <fieldset class="q"><legend>Quantos funcionários a clínica tem?</legend><div class="pills"><label class="pill"><input type="radio" name="funcionarios" value="1 a 5"><span>1 a 5</span></label><label class="pill"><input type="radio" name="funcionarios" value="6 a 15"><span>6 a 15</span></label><label class="pill"><input type="radio" name="funcionarios" value="16 a 30"><span>16 a 30</span></label><label class="pill"><input type="radio" name="funcionarios" value="Mais de 30"><span>Mais de 30</span></label></div></fieldset>
+  <fieldset class="q"><legend>Quantas pessoas atendem o WhatsApp e o telefone?</legend><div class="pills"><label class="pill"><input type="radio" name="atendentes" value="1 pessoa"><span>1 pessoa</span></label><label class="pill"><input type="radio" name="atendentes" value="2 a 3"><span>2 a 3</span></label><label class="pill"><input type="radio" name="atendentes" value="4 ou mais"><span>4 ou mais</span></label><label class="pill"><input type="radio" name="atendentes" value="Ninguém fixo"><span>Ninguém fixo</span></label></div></fieldset>
+</div>
+        <div class="fstep" data-step="2" hidden>
+  <fieldset class="q"><legend>A clínica tem site?</legend><div class="pills"><label class="pill"><input type="radio" name="site" value="Sim, atualizado"><span>Sim, atualizado</span></label><label class="pill"><input type="radio" name="site" value="Sim, mas desatualizado"><span>Sim, mas desatualizado</span></label><label class="pill"><input type="radio" name="site" value="Não tem"><span>Não tem</span></label></div></fieldset>
+  <fieldset class="q"><legend>A clínica aparece no Google Maps (Perfil de Empresa)?</legend><div class="pills"><label class="pill"><input type="radio" name="google" value="Sim"><span>Sim</span></label><label class="pill"><input type="radio" name="google" value="Não"><span>Não</span></label><label class="pill"><input type="radio" name="google" value="Não sei"><span>Não sei</span></label></div></fieldset>
+  <fieldset class="q"><legend>Como está o Instagram?</legend><div class="pills"><label class="pill"><input type="radio" name="instagram" value="Ativo, posta toda semana"><span>Ativo, posta toda semana</span></label><label class="pill"><input type="radio" name="instagram" value="Existe, mas parado"><span>Existe, mas parado</span></label><label class="pill"><input type="radio" name="instagram" value="Não tem"><span>Não tem</span></label></div></fieldset>
+  <fieldset class="q"><legend>Faz anúncios pagos (Instagram ou Google)?</legend><div class="pills"><label class="pill"><input type="radio" name="anuncios" value="Sim, hoje"><span>Sim, hoje</span></label><label class="pill"><input type="radio" name="anuncios" value="Já fez"><span>Já fez</span></label><label class="pill"><input type="radio" name="anuncios" value="Nunca fez"><span>Nunca fez</span></label></div></fieldset>
+  <fieldset class="q"><legend>O paciente consegue agendar sozinho, on-line?</legend><div class="pills"><label class="pill"><input type="radio" name="agenda" value="Sim"><span>Sim</span></label><label class="pill"><input type="radio" name="agenda" value="Não"><span>Não</span></label></div></fieldset>
+</div>
+        <div class="fstep" data-step="3" hidden>
+  <fieldset class="q"><legend>Quais são as principais dificuldades hoje?<span class="qhint">Marque quantas quiser</span></legend><div class="pills"><label class="pill"><input type="checkbox" name="dificuldades" value="Demora para responder no WhatsApp"><span>Demora para responder no WhatsApp</span></label><label class="pill"><input type="checkbox" name="dificuldades" value="Mensagens à noite e no fim de semana ficam sem resposta"><span>Mensagens à noite e no fim de semana ficam sem resposta</span></label><label class="pill"><input type="checkbox" name="dificuldades" value="Muitos pacientes faltam"><span>Muitos pacientes faltam</span></label><label class="pill"><input type="checkbox" name="dificuldades" value="Orçamentos enviados sem retorno"><span>Orçamentos enviados sem retorno</span></label><label class="pill"><input type="checkbox" name="dificuldades" value="Equipe sem treinamento de atendimento"><span>Equipe sem treinamento de atendimento</span></label><label class="pill"><input type="checkbox" name="dificuldades" value="Poucos pacientes novos"><span>Poucos pacientes novos</span></label><label class="pill"><input type="checkbox" name="dificuldades" value="Horários vazios na agenda"><span>Horários vazios na agenda</span></label><label class="pill"><input type="checkbox" name="dificuldades" value="Não sei de onde vêm os pacientes"><span>Não sei de onde vêm os pacientes</span></label></div></fieldset>
+  <fieldset class="q"><legend>Alguém gerencia e treina o time comercial?</legend><div class="pills"><label class="pill"><input type="radio" name="gestao" value="Sim"><span>Sim</span></label><label class="pill"><input type="radio" name="gestao" value="Em parte"><span>Em parte</span></label><label class="pill"><input type="radio" name="gestao" value="Não"><span>Não</span></label></div></fieldset>
+  <fieldset class="q"><legend>Já usa inteligência artificial ou robô no atendimento?</legend><div class="pills"><label class="pill"><input type="radio" name="ia" value="Sim, uso IA"><span>Sim, uso IA</span></label><label class="pill"><input type="radio" name="ia" value="Só respostas prontas"><span>Só respostas prontas</span></label><label class="pill"><input type="radio" name="ia" value="Não uso"><span>Não uso</span></label></div></fieldset>
+  <fieldset class="q"><legend>Quantas mensagens chegam por dia no WhatsApp?</legend><div class="pills"><label class="pill"><input type="radio" name="mensagens" value="Até 20"><span>Até 20</span></label><label class="pill"><input type="radio" name="mensagens" value="20 a 50"><span>20 a 50</span></label><label class="pill"><input type="radio" name="mensagens" value="50 a 100"><span>50 a 100</span></label><label class="pill"><input type="radio" name="mensagens" value="Mais de 100"><span>Mais de 100</span></label><label class="pill"><input type="radio" name="mensagens" value="Não sei"><span>Não sei</span></label></div></fieldset>
+  <label class="fld"><span>Quer contar mais alguma coisa? (opcional)</span><textarea name="obs" rows="3"></textarea></label>
+</div>
+        <div class="fstep" data-step="4" hidden>
+  <div class="res-head">
+    <div class="res-num"><span id="resCount">0</span></div>
+    <div><p class="res-kicker">SEU PRÉ-DIAGNÓSTICO</p><h3 id="resTitle" style="margin:0; font-size:24px; line-height:1.25; color:#0B1F2A;">Pontos de atenção da sua clínica</h3></div>
+  </div>
+  <ul id="resList" class="res-list"></ul>
+  <div class="res-services"><span style="font-size:14px; font-weight:600; color:#33505A;">Onde a SAAD pode ajudar:</span> <span id="resServices"></span></div>
+  <p style="margin:0; font-size:14px; line-height:1.6; color:#4A6670;">Este é um retrato inicial, feito com as suas respostas. No diagnóstico completo, a SAAD mede o atendimento real da clínica e mostra os números.</p>
+</div>
+        <p id="fErr" class="ferr" role="alert" hidden>Preencha o nome da clínica e o seu nome para continuar.</p>
+        <div class="fnav">
+          <button type="button" id="fBack" class="fbtn fbtn-ghost" hidden>Voltar</button>
+          <button type="button" id="fNext" class="fbtn fbtn-main">Continuar</button>
+          <a id="fSend" class="fbtn fbtn-wa" href="#" target="_blank" rel="noopener" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"></path></svg>Enviar e agendar meu diagnóstico</a>
+        </div>
+        <p class="fpriv">Suas respostas vão só para a SAAD, pelo WhatsApp, e são usadas apenas para preparar o seu diagnóstico, conforme a LGPD.</p>
+      </form>
     </div>
   </section>
 
@@ -362,6 +452,95 @@ html{scroll-behavior:smooth}
     else later(300, function(){ rotate((w+1) % words.length, 0, true); });
   }
   if (!reduce){ chat(); rotate(0, 'agenda consultas'.length, true); } else { set({done:1}); }
+})();
+</script>
+<script>
+(function(){
+  var form = document.getElementById('diagForm'); if (!form) return;
+  var steps = form.querySelectorAll('.fstep'), cur = 1;
+  var names = {1:'Sua clínica', 2:'Presença digital', 3:'Atendimento e vendas'};
+  var bar = document.getElementById('fBar'), lbl = document.getElementById('fStepLabel'), pct = document.getElementById('fStepPct');
+  var back = document.getElementById('fBack'), next = document.getElementById('fNext'), send = document.getElementById('fSend'), err = document.getElementById('fErr');
+  function val(n){ var el = form.querySelector('[name="'+n+'"]:checked') || form.querySelector('input[type=text][name="'+n+'"], textarea[name="'+n+'"]'); return el ? (el.value || '').trim() : ''; }
+  function vals(n){ return Array.prototype.map.call(form.querySelectorAll('[name="'+n+'"]:checked'), function(e){ return e.value; }); }
+  function show(n){
+    cur = n; steps.forEach(function(s){ s.hidden = Number(s.dataset.step) !== n; });
+    var p = n >= 4 ? 100 : Math.round(n/3*100); bar.style.width = p + '%'; pct.textContent = p + '%';
+    lbl.textContent = n >= 4 ? 'Pronto · seu pré-diagnóstico' : 'Etapa ' + n + ' de 3 · ' + names[n];
+    back.hidden = n === 1; next.hidden = n >= 4; send.hidden = n < 4;
+    next.textContent = n === 3 ? 'Ver meu pré-diagnóstico' : 'Continuar';
+    err.hidden = true;
+    var top = document.getElementById('diagnostico'); if (n > 1 && top) top.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  function analyse(){
+    var pts = [], svc = [];
+    function add(t, d, s){ pts.push([t, d, s]); if (svc.indexOf(s) < 0) svc.push(s); }
+    var dif = vals('dificuldades');
+    var has = function(x){ return dif.indexOf(x) >= 0; };
+    if (has('Demora para responder no WhatsApp') || has('Mensagens à noite e no fim de semana ficam sem resposta'))
+      add('Pacientes esperando resposta', 'Quem não recebe resposta rápida costuma agendar onde responderem primeiro.', 'IA no WhatsApp');
+    var ia = val('ia');
+    if (ia && ia !== 'Sim, uso IA') add('Atendimento ainda sem inteligência artificial', 'Uma IA responde em segundos, 24 horas, e passa para a equipe quando precisa.', 'IA no WhatsApp');
+    if (val('agenda') === 'Não') add('Paciente não consegue agendar sozinho', 'A IA pode oferecer horários e agendar direto pelo WhatsApp.', 'IA no WhatsApp');
+    var m = val('mensagens'), at = val('atendentes');
+    if ((m === '50 a 100' || m === 'Mais de 100') && (at === '1 pessoa' || at === 'Ninguém fixo')) add('Equipe sobrecarregada no WhatsApp', 'Muitas mensagens por dia para pouca gente atendendo.', 'IA no WhatsApp');
+    if (has('Muitos pacientes faltam') || has('Horários vazios na agenda')) add('Faltas e horários vazios', 'Confirmações e lembretes automáticos ajudam a manter a agenda cheia.', 'IA no WhatsApp');
+    if (has('Orçamentos enviados sem retorno')) add('Orçamentos sem acompanhamento', 'Falta um processo para voltar a falar com quem pediu orçamento.', 'Estruturação comercial');
+    var g = val('gestao');
+    if (g === 'Não' || g === 'Em parte') add('Time comercial sem gestão contínua', 'Sem roteiro, metas e acompanhamento, cada atendente faz de um jeito.', 'Estruturação comercial');
+    if (has('Equipe sem treinamento de atendimento')) add('Equipe sem treinamento', 'Treinamento prático com a realidade da clínica e auditoria depois.', 'Treinamento da equipe');
+    if (has('Não sei de onde vêm os pacientes')) add('Sem saber de onde vêm os pacientes', 'Indicadores simples mostram quais canais trazem consultas.', 'Estruturação comercial');
+    var site = val('site');
+    if (site === 'Não tem') add('Clínica sem site', 'Muitos pacientes pesquisam no Google antes de escolher a clínica.', 'Criação de site');
+    else if (site === 'Sim, mas desatualizado') add('Site desatualizado', 'Um site rápido, feito para o celular, com botão de WhatsApp.', 'Criação de site');
+    var go = val('google');
+    if (go === 'Não' || go === 'Não sei') add('Clínica pode não estar no Google Maps', 'O Perfil de Empresa é o que aparece quando alguém busca a especialidade na cidade.', 'Perfil no Google');
+    if (has('Poucos pacientes novos') && go === 'Sim') add('Poucos pacientes novos', 'Melhorar a posição no Google e as avaliações traz mais procura.', 'Perfil no Google');
+    var ins = val('instagram');
+    if (ins === 'Existe, mas parado' || ins === 'Não tem') add('Instagram sem movimento', 'Conteúdo frequente e link direto para o WhatsApp.', 'Gestão de conteúdo');
+    var an = val('anuncios');
+    if (an === 'Já fez' || an === 'Nunca fez') add('Sem anúncios ativos', 'Anúncios ligados ao WhatsApp trazem pacientes novos de forma previsível.', 'Anúncios pagos');
+    return {pts: pts, svc: svc};
+  }
+  function render(){
+    var r = analyse(), list = document.getElementById('resList');
+    list.innerHTML = '';
+    r.pts.forEach(function(p, i){
+      var li = document.createElement('li'); li.style.animationDelay = (i * 0.07) + 's';
+      var dot = document.createElement('span'); dot.className = 'res-dot';
+      var box = document.createElement('div');
+      var b = document.createElement('b'); b.textContent = p[0];
+      var t = document.createElement('span'); t.textContent = p[1] + ' ';
+      var sm = document.createElement('small'); sm.textContent = '→ ' + p[2];
+      box.appendChild(b); box.appendChild(t); box.appendChild(sm); li.appendChild(dot); li.appendChild(box); list.appendChild(li);
+    });
+    document.getElementById('resCount').textContent = r.pts.length;
+    document.getElementById('resTitle').textContent = r.pts.length === 0 ? 'Sua clínica está bem encaminhada' : (r.pts.length === 1 ? '1 ponto de atenção na sua clínica' : r.pts.length + ' pontos de atenção na sua clínica');
+    var sv = document.getElementById('resServices'); sv.innerHTML = '';
+    (r.svc.length ? r.svc : ['Diagnóstico completo']).forEach(function(x){ var c = document.createElement('span'); c.className = 'res-chip'; c.textContent = x; sv.appendChild(c); sv.appendChild(document.createTextNode(' ')); });
+    var L = ['Olá, SAAD! Quero um diagnóstico do atendimento da minha clínica.', ''];
+    function line(k, v){ if (v) L.push('*' + k + ':* ' + v); }
+    line('Clínica', val('clinica')); line('Nome', val('nome') + (val('funcao') ? ' (' + val('funcao') + ')' : ''));
+    line('Especialidade', val('especialidade')); line('Cidade', val('cidade'));
+    line('Funcionários', val('funcionarios')); line('Atendem WhatsApp/telefone', val('atendentes'));
+    line('Site', val('site')); line('Google Maps', val('google')); line('Instagram', val('instagram')); line('Anúncios', val('anuncios')); line('Agendamento on-line', val('agenda'));
+    line('Dificuldades', vals('dificuldades').join('; ')); line('Gestão do time comercial', val('gestao')); line('Usa IA no atendimento', val('ia')); line('Mensagens por dia', val('mensagens'));
+    line('Observações', val('obs'));
+    L.push(''); L.push('*Pré-diagnóstico do site:* ' + r.pts.length + ' pontos de atenção' + (r.svc.length ? ' (' + r.svc.join(', ') + ')' : ''));
+    send.href = 'https://wa.me/5579996873088?text=' + encodeURIComponent(L.join('\n'));
+  }
+  next.addEventListener('click', function(){
+    if (cur === 1){
+      var ok = true;
+      ['clinica','nome'].forEach(function(n){ var el = form.querySelector('[name="'+n+'"]'); var bad = !el.value.trim(); el.classList.toggle('bad', bad); if (bad) ok = false; });
+      if (!ok){ err.hidden = false; return; }
+    }
+    if (cur === 3) render();
+    show(cur + 1);
+  });
+  back.addEventListener('click', function(){ show(cur - 1); });
+  form.addEventListener('submit', function(e){ e.preventDefault(); });
+  form.addEventListener('keydown', function(e){ if (e.key === 'Enter' && e.target.tagName === 'INPUT'){ e.preventDefault(); next.click(); } });
 })();
 </script>
 </body>
